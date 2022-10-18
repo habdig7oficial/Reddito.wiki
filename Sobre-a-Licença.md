@@ -28,7 +28,7 @@ _______
 
 A licença GFDL (GNU Free Documentation License) é uma licença criada para a documentação de [Software Livre](https://www.gnu.org/philosophy/free-sw.pt-br.html), ela permite a criação de uma documentação livre, respeitando as necessidades deste tipo de softaware. Apesar de nosso projeto não utilizar uma licença [Copyleft](https://www.gnu.org/licenses/copyleft.pt-br.html) para a aplicação acreditamos que a GFDL, proporciona todas as ferramentas que nós e nossa comunidade prescisamos para desenvolver uma documentação atualizada, simples, organizada e acessível.
 
-Para ficar ciente dos detalhes Jurídicos leia a seção intitulada [“GNU Free Documentation License”](https://github.com/Anne-Ribeiro/2emia-projeto/wiki/GNU-Free-Documentation-License) ou [A página da licença](https://www.gnu.org/licenses/fdl-1.3.pt-br.html)
+Para ficar ciente dos detalhes Jurídicos leia a seção intitulada [“GNU Free Documentation License”](https://github.com/habdig7oficial/Reddito/wiki/GNU-Free-Documentation-License) ou [A página da licença](https://www.gnu.org/licenses/fdl-1.3.pt-br.html)
 
 -------------------------------
 
