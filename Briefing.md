@@ -66,7 +66,7 @@ A empresa através de mais acessos ocorridos em decorrência dessa novas impleme
 ## APARÊNCIA (DESIGN) 
 
 ### Tem em mente alguma aparência para o web site?
-- [Figma Design](https://www.figma.com/file/hV3VmdIcAF7X02ZFEKa1F8/AC2---CG?node-id=0%3A1)
+- [Figma Design](https://www.figma.com/community/file/1151884216065255418)
 
 ### Quais são alguns outros sites da web que você gosta? O que você gosta a respeito deles? Se possível, envie links de referência.
 Algumas referências de sites são:
