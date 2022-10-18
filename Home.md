@@ -3,7 +3,7 @@
 ![GitHub](https://img.shields.io/github/license/Anne-Ribeiro/2emia-projeto?style=for-the-badge)
 ![W3C Validation](https://img.shields.io/w3c-validation/default?style=for-the-badge&targetUrl=https%3A%2F%2Fanne-ribeiro.github.io%2F2emia-projeto%2F)
 
-### Reddito é um projeto Open Source, disponível sob a licença  [**MIT**](https://github.com/Anne-Ribeiro/2emia-projeto/blob/30a9b3ecb9994bb1f5958e4ccdb234837f50e56c/LICENSE) 
+### Reddito é um projeto Open Source, disponível sob a licença  [**MIT**](https://github.com/habdig7oficial/Reddito/blob/AC1-frontend-final/LICENSE) 
 
 ________
 
@@ -12,7 +12,7 @@ Este são os tópicos disponíveis até agora:
 - [README](https://github.com/habdig7oficial/Reddito/blob/AC1-frontend-final/README.md)
 - [Briefing](https://github.com/Anne-Ribeiro/2emia-projeto/wiki/Briefing)
 - [Wireframe](https://www.figma.com/community/file/1151884216065255418) 
-- [Sobre a licença](https://github.com/Anne-Ribeiro/2emia-projeto/wiki/Sobre-a-Licen%C3%A7a)
+- [Sobre a licença](https://github.com/habdig7oficial/Reddito/wiki/Sobre-a-Licen%C3%A7a)
 - [Participe](https://github.com/Anne-Ribeiro/2emia-projeto/wiki/Participe)
 
 
