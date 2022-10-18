@@ -22,6 +22,12 @@ A licença MIT (também conhecida como Expat) é utilizada para todos os arquivo
 
 ***Isto não é um aviso legal**
 
+
+
+Depois disso sinta-se livre para utilizar e clonar nosso projeto no git hub:
+
+`git clone https://github.com/habdig7oficial/Reddito.git`
+
 _______
 
 ## ➜ Sobre a Licença GFDL - (documentação)
