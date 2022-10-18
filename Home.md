@@ -11,7 +11,8 @@ Este são os tópicos disponíveis até agora:
 
 - [README](https://github.com/habdig7oficial/Reddito/blob/AC1-frontend-final/README.md)
 - [Briefing](https://github.com/Anne-Ribeiro/2emia-projeto/wiki/Briefing)
-- [Wireframe](https://www.figma.com/community/file/1151884216065255418) 
+- [Wireframe](https://www.figma.com/community/file/1151884216065255418)
+- [Estrutura de Diretório](https://github.com/habdig7oficial/Reddito/wiki/Estrutura-de-Diret%C3%B3rios)
 - [Sobre a licença](https://github.com/habdig7oficial/Reddito/wiki/Sobre-a-Licen%C3%A7a)
 - [Participe](https://github.com/habdig7oficial/Reddito/wiki/Participe)
 
