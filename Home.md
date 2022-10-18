@@ -1,6 +1,6 @@
 # Bem Vindo a documentação do Reddito 🎉
 
-![GitHub](https://img.shields.io/github/license/Anne-Ribeiro/2emia-projeto?style=for-the-badge)
+[![GitHub](https://img.shields.io/github/license/Anne-Ribeiro/2emia-projeto?style=for-the-badge)](https://github.com/habdig7oficial/Reddito/blob/AC1-frontend-final/LICENSE)
 ![W3C Validation](https://img.shields.io/w3c-validation/default?style=for-the-badge&targetUrl=https%3A%2F%2Fanne-ribeiro.github.io%2F2emia-projeto%2F)
 
 ### Reddito é um projeto Open Source, disponível sob a licença  [**MIT**](https://github.com/habdig7oficial/Reddito/blob/AC1-frontend-final/LICENSE) 
