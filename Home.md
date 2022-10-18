@@ -9,7 +9,7 @@ ________
 
 Este são os tópicos disponíveis até agora:
 
-- [README](https://github.com/Anne-Ribeiro/2emia-projeto/blob/30a9b3ecb9994bb1f5958e4ccdb234837f50e56c/README.md)
+- [README](https://github.com/habdig7oficial/Reddito/blob/AC1-frontend-final/README.md)
 - [Briefing](https://github.com/Anne-Ribeiro/2emia-projeto/wiki/Briefing)
 - [Wireframe](https://www.figma.com/community/file/1151884216065255418) 
 - [Sobre a licença](https://github.com/Anne-Ribeiro/2emia-projeto/wiki/Sobre-a-Licen%C3%A7a)
