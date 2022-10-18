@@ -15,7 +15,7 @@ Você pode compartilhar nosso projeto  e seus forks uma comunidade viva e engaja
 ### ➜ Sugerindo Propostas 
 
 A importância de um projeto se deve a atender alguma demanda de um certo nicho e para isso conhecer nosso público e propostas é fundamental, você pode se comunicar com nossos contribuidores nas 
- [issues](https://github.com/Anne-Ribeiro/2emia-projeto/issues) do github
+ [páginas de suporte](#) do github
 
 -------------------------------
 
