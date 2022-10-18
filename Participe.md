@@ -24,6 +24,5 @@ A importância de um projeto se deve a atender alguma demanda de um certo nicho 
 
 [![GFDL logo ](https://www.gnu.org/graphics/gfdl-logo.svg)](https://www.gnu.org/licenses/fdl-1.3.html)
 
-Permissão concedida para copiar, distribuir e/ou modificar este documento sob os termos da Licença de Documentação Livre GNU, Versão 1.3 ou qualquer versão mais recente publicada pela Free Software Foundation; sem Seções Invariantes, Textos de Capa Frontal, e sem Textos de Contracapa. Uma cópia da licença está incluída na seção intitulada [“GNU Free Documentation License”](https://github.com/Anne-Ribeiro/2emia-projeto/wiki/GNU-Free-Documentation-License)
-
+Permissão concedida para copiar, distribuir e/ou modificar este documento sob os termos da Licença de Documentação Livre GNU, Versão 1.3 ou qualquer versão mais recente publicada pela Free Software Foundation; sem Seções Invariantes, Textos de Capa Frontal, e sem Textos de Contracapa. Uma cópia da licença está incluída na seção intitulada [“GNU Free Documentation License”](https://github.com/habdig7oficial/Reddito/wiki/GNU-Free-Documentation-License) ou no site oficial do GNU [(https://www.gnu.org/licenses/fdl-1.3.pt-br.html)](https://www.gnu.org/licenses/fdl-1.3.pt-br.html)
 
