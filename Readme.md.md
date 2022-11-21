@@ -6,7 +6,7 @@
 > **Um site de cadastro de receitas pessoais, possibilitando a acessibilidade dos usuários de forma simples e intuitiva. Também promovemos o compartilhamento delas e a opção de dar notas e observações para as receitas feitas.**
 
 
-##### Copyright &#169; 2022 Anne dos Santos Ribeiro, Carolina Barbosa Pacífico de Almeida, Heloísa Real, Julie Missae Sanday, Maria Clara Gomes Gonçalves, Mateus Felipe da Silveira Vieira
+##### **Copyright &#169; 2022 Anne dos Santos Ribeiro, Carolina Barbosa Pacífico de Almeida, Heloísa Real, Julie Missae Sanday, Maria Clara Gomes Gonçalves, Mateus Felipe da Silveira Vieira**
 
 ###### O Reddito é [Open/Free Software](https://www.gnu.org/philosophy/open-source-misses-the-point.html.en) distribuido na licença leniente [MIT](https://github.com/habdig7oficial/Reddito/blob/main/LICENSE). 
 
@@ -18,9 +18,9 @@
 
 -------------------------------
 
-### &#10140; Este documento é parte da documentação do Reddito
+# &#10140; Este documento é parte da documentação do Reddito
 
-**Copyright &#169; 2022 Anne dos Santos Ribeiro, Carolina Barbosa Pacífico de Almeida, Heloísa Real, Julie Missae Sanday, Maria Clara Gomes Gonçalves, Mateus Felipe da Silveira Vieira**
+#### **Copyright &#169; 2022 Anne dos Santos Ribeiro, Carolina Barbosa Pacífico de Almeida, Heloísa Real, Julie Missae Sanday, Maria Clara Gomes Gonçalves, Mateus Felipe da Silveira Vieira**
 
 [![GFDL logo ](https://www.gnu.org/graphics/gfdl-logo.svg)](https://www.gnu.org/licenses/fdl-1.3.html)
 
