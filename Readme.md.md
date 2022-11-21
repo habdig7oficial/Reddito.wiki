@@ -1,4 +1,4 @@
-# &#10140; Bem Vindo ao Reddito &#127881;
+<h1 align="center" >&#10140; Bem Vindo ao Reddito &#127881;</h1>
 
 [![Licença do Reddito](https://img.shields.io/github/license/habdig7oficial/Reddito?color=%237DAD61&label=LICEN%C3%87A&logo=Reddito&logoColor=%233E5133&style=for-the-badge)](https://github.com/habdig7oficial/Reddito/blob/main/LICENSE) [![GitHub commit activity](https://img.shields.io/github/commit-activity/y/habdig7oficial/Reddito?color=6B8A53&label=Frequ%C3%AAncia%20de%20Commits&logo=Frequ%C3%AAncia%20de%20Commits&style=for-the-badge) ![Tamanho de Download](https://img.shields.io/github/languages/code-size/habdig7oficial/Reddito?color=%233E5133&label=Tamanho%20de%20Download&logo=Reddito&style=for-the-badge)](https://github.com/habdig7oficial/Reddito)
 
