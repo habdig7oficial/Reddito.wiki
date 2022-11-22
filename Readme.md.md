@@ -86,12 +86,12 @@ http://localhost:sua_porta
 
 ## &#10140; Documentação!
 
-Acesse a documentação do Reddito de Forma online atrvés de nossa [Wiki no GitHub](https://github.com/habdig7oficial/Reddito/wiki) ou obtenha uma cópia física nas livrarias ou falando [conosco](mailto:habdig7@gmail.com)
+Acesse a documentação do Reddito de Forma online através de nossa [Wiki no GitHub](https://github.com/habdig7oficial/Reddito/wiki) ou obtenha uma cópia física nas livrarias ou falando [conosco](mailto:habdig7@gmail.com)
 
 
 ## &#10140; Roadmap:
 
-Toda a nossa organização e planejamento estão públicamente disponíveis no [Trello](https://trello.com/b/jWWfNBZU/reddito).
+Toda a organização e planejamento em relação ao projeto estão publicamente disponíveis no [Trello](https://trello.com/b/jWWfNBZU/reddito).
 
 
 ## &#10140; Autores:
@@ -102,7 +102,7 @@ Toda a nossa organização e planejamento estão públicamente disponíveis no [
 - Maria Clara Gomes Gonçalves de Almeida - Designer Gráfico - rm11959
 - Mateus Felipe da Silveira Vieira - Backend e Banco de Dados - rm14598
 
-Quer ter seu nome aparecendo aqui um dia? Faça suas contribuições e faça um pull request
+Gostaria de ter seu nome aparecendo aqui algum dia? Comece agora as contribuições e faça um pull request!
 
 <div align="center">
 <a href="https://reddito-server.herokuapp.com/">
