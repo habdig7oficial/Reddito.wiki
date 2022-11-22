@@ -115,7 +115,7 @@ Toda a organização e planejamento em relação ao projeto estão publicamente 
 
 ## &#10140; Autores:
  
-| Integrantes | Funções | RM | Git Hub 
+| Integrantes | Funções | RM | Git Hub User 
 |------------------------------ | -------------------  | -------------| ----------- |
 | ***Anne dos Santos Ribeiro*** | ***Líder e Organizadora*** | 13537 | [Anne-Ribeiro](https://github.com/Anne-Ribeiro)
 | Carolina Barbosa Pacífico de Almeida | Designer Gráfico | 13704 | [CarolinaPacifico](https://github.com/CarolinaPacifico)
