@@ -84,9 +84,9 @@ http://localhost:sua_porta
 
 
 
-## &#10140; Documentação:
+## &#10140; Documentação!
 
-Acesse a documentação do Reddito de Forma online atrvés de nossa [Wiki no GitHub](https://github.com/habdig7oficial/Reddito/wiki) ou obtenha uma cópia física nas melhores livrarias ou entrando em contato [conosco](mailto:habdig7@gmail.com)
+Acesse a documentação do Reddito de Forma online atrvés de nossa [Wiki no GitHub](https://github.com/habdig7oficial/Reddito/wiki) ou obtenha uma cópia física nas livrarias ou falando [conosco](mailto:habdig7@gmail.com)
 
 
 ## &#10140; Roadmap:
@@ -95,22 +95,20 @@ Toda a nossa organização e planejamento estão públicamente disponíveis no [
 
 
 ## &#10140; Autores:
+- ***Anne dos Santos Ribeiro*** - Líder e Organizadora - rm13537 
+- Carolina Barbosa Pacífico de Almeida - Designer Gráfico - rm13704
+- Heloísa Real - Frontend - rm13299
+- Julie Missae Sanday - Designer Gráfico - rm12152
+- Maria Clara Gomes Gonçalves de Almeida - Designer Gráfico - rm11959
+- Mateus Felipe da Silveira Vieira - Backend e Banco de Dados - rm14598
 
-Nome | Função | RM | Usuário no GitHub
---------- | ------ | --------- | ----
-| ***Anne dos Santos Ribeiro*** | ***Líder e Organizadora*** | 13537 | [Anne-Ribeiro](https://github.com/Anne-Ribeiro)
-| Carolina Barbosa Pacífico de Almeida | Designer Gráfico | 13704 | [CarolinaPacifico](https://github.com/CarolinaPacifico)
-| Heloísa Real | Frontend | 13299 | [heloreal17](https://github.com/heloreal17)
-| Julie Missae Sanday | Designer Gráfico | rm12152 | [sandayjulie](https://github.com/sandayjulie)
-| Maria Clara Gomes Gonçalves de Almeida | Designer Gráfico | 11959 | [Perguntar depois]()
-| Mateus Felipe da Silveira Vieira | Backend e Banco de Dados | 14598 | [habdig7oficial](https://github.com/habdig7oficial)
+Quer ter seu nome aparecendo aqui um dia? Faça suas contribuições e faça um pull request
 
-Quer ter seu nome aparecendo aqui um dia? Faça suas contribuições e faça um pull request!
-Nota: Para seu código ser aceito ele dever ser compatível com a licença MIT utilizada em nosso projeto
-
-
-
-## &#10140; Redes Sociais:
+<div align="center">
+<a href="https://reddito-server.herokuapp.com/">
+<img width="160" src="https://raw.githubusercontent.com/habdig7oficial/Reddito/bazuca-backend%2B%2B/src/assets/Images/logohomepage.png" >
+</a>
+</div>
 
 <div align="center">
 <img width="40" src="https://raw.githubusercontent.com/habdig7oficial/Reddito/bazuca-backend%2B%2B/src/assets/Images/instagram.png" alt="Reddito Instagram">
