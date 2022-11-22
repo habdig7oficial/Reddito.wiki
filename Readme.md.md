@@ -14,7 +14,7 @@
 <img alt="Frequência de Commits" src="https://img.shields.io/github/commit-activity/y/habdig7oficial/Reddito?color=6B8A53&amp;label=Frequ%C3%AAncia%20de%20Commits&amp;logo=Frequ%C3%AAncia%20de%20Commits&amp;style=for-the-badge"> <img alt="Tamanho de Download" src="https://img.shields.io/github/languages/code-size/habdig7oficial/Reddito?color=%233E5133&amp;label=Tamanho%20de%20Download&amp;logo=Reddito&amp;style=for-the-badge"></a>
 </div>
 
-> **Um site de cadastro de receitas pessoais, possibilitando a acessibilidade dos usuários de forma simples e intuitiva. Também promovemos o compartilhamento delas e a opção de dar notas e observações para as receitas feitas.**
+> **Um site de cadastro de receitas pessoais, que possibilita a acessibilidade dos usuários de forma simples e intuitiva. Também promovemos o compartilhamento delas e a opção de dar notas e observações para as receitas feitas.**
 
 ##### **Copyright &#169; 2022 Anne dos Santos Ribeiro, Carolina Barbosa Pacífico de Almeida, Heloísa Real, Julie Missae Sanday, Maria Clara Gomes Gonçalves, Mateus Felipe da Silveira Vieira**
 
